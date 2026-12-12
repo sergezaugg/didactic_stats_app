@@ -46,14 +46,11 @@ overrides
  
 :root {
     --vb-bg-panels: #E2DCCF; 
-   
 }
 
 [data-bs-theme="dark"] {
-    --vb-bg-panels: #191612;
-   
+    --vb-bg-panels: #302d27;
 }
-
 
 h6 {
     font-size: 1.1rem;
