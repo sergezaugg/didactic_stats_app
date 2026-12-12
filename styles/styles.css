@@ -39,166 +39,29 @@
 
 
 
-/* =========================
-   LIGHT MODE
-   ========================= */
-   
-[data-bs-theme='light'] h6 {
-    font-size: 1.1rem;
-    color: rgb(57, 51, 46);
-    font-weight: 650;
-}
-
-[data-bs-theme='light'] {
-  --bs-body-bg: rgb(247, 242, 237);
-  --bs-body-color: rgb(57, 51, 46);
-  --bs-heading-color: var(--bs-body-color);
-}
-
-[data-bs-theme="light"] .card {
-  --bs-card-bg: rgb(255, 255, 255);
-  --bs-card-border-color: rgb(207, 197, 184);
-}
-
-
-[data-bs-theme="light"] .well {
-  background-color: #EBE3DA;
-  color: var(--bs-body-color);
-}
-
-[data-bs-theme="light"] .panel-custom {
-  background-color: #EBE3DA;
-  color: var(--bs-body-color);
-}
-
-/* Buttons */
-
-[data-bs-theme="light"] button[id$="btn_rerun"],
-[data-bs-theme="light"] button[id$="btn_rerun_sim"] {
-  --bs-btn-bg: rgb(118, 100, 81);
-  --bs-btn-hover-bg: rgb(96, 80, 64);
-  --bs-btn-active-bg: rgb(81, 67, 53);
-  --bs-btn-border-color: rgb(118, 100, 81);
-  --bs-btn-color: rgb(255, 255, 255);
-
-  color: rgb(36, 33, 30) !important;
-  background-color: rgb(195, 184, 170) !important;
-  background-image: none !important;
-}
-
-
-
 
 /* =========================
-   DARK MODE
-   ========================= */
-
-[data-bs-theme='dark'] h6 {
-    font-size: 1.1rem;
-    color: rgb(216, 208, 197);
-    font-weight: 650;
-}
-
-[data-bs-theme='dark'] {
-  --bs-body-bg: rgb(8, 5, 00);
-  --bs-body-color: rgb(216, 208, 197);
-  --bs-heading-color: var(--bs-body-color);
-}
-
-[data-bs-theme="dark"] .card {
-  --bs-card-bg: rgb(48, 43, 39);
-  --bs-card-border-color: rgb(81, 72, 64);
-}
-
-[data-bs-theme="dark"] .well {
-  background-color: rgb(25, 22, 18);
-  color: var(--bs-body-color);
-}
-
-[data-bs-theme="dark"] .panel-custom {
-  background-color: rgb(25, 22, 18);
-  color: var(--bs-body-color);
-}
-
-/* Buttons */
-
-[data-bs-theme="dark"] button[id$="btn_rerun"],
-[data-bs-theme="dark"] button[id$="btn_rerun_sim"] {
-  --bs-btn-bg: rgb(181, 161, 139);
-  --bs-btn-hover-bg: rgb(198, 179, 157);
-  --bs-btn-active-bg: rgb(157, 137, 115);
-  --bs-btn-border-color: rgb(181, 161, 139);
-  --bs-btn-color: rgb(36, 33, 30);
-
-  color: rgb(232, 222, 210)  !important;
-  background-color: rgb(81, 72, 64) !important;
-  background-image: none !important;
-}
-
-
-
-
-
-/*---------------
-SLIDERS – 
-----------------*/   
-
-
-/* Light mode – warm cream */
-:root {
-  --vb-bg: #f7f0dc;
-  --vb-text: #302d27;
-  --vb-title: #85745c;
-  --vb-border: #85745c;
-}
-
-/* Dark mode – warm charcoal / brown */
-[data-bs-theme="dark"] {
-  --vb-bg: #302d27;
-  --vb-text: #f7f0dc;
-  --vb-title: #c0ad8d;
-  --vb-border: #c0ad8d;
-}
-
-
-
-  
-/* Sliders – Sandstone light/dark */
-
-.irs--shiny .irs-line {
-  background: var(--vb-border) !important;
-}
-
-.irs--shiny .irs-bar {
-  background: var(--vb-title) !important;
-}
-
-.irs--shiny .irs-handle {
-  background: var(--vb-bg) !important;
-  border: 2px solid var(--vb-title) !important;
-}
-
-.irs--shiny .irs-single,
-.irs--shiny .irs-from,
-.irs--shiny .irs-to {
-  background: var(--vb-bg) !important;
-  color: var(--vb-text) !important;
-  border: 1px solid var(--vb-border) !important;
-}
-
-.irs--shiny .irs-single::before,
-.irs--shiny .irs-from::before,
-.irs--shiny .irs-to::before {
-  border-top-color: var(--vb-border) !important;
-}
-
-.irs--shiny .irs-min,
-.irs--shiny .irs-max {
-  color: var(--vb-text) !important;
-}
-
-.irs--shiny .irs-grid-text {
-  color: var(--vb-title) !important;
-}
+overrides
+========================= */
  
+:root {
+    --vb-bg-panels: #E2DCCF; 
    
+}
+
+[data-bs-theme="dark"] {
+    --vb-bg-panels: #191612;
+   
+}
+
+
+h6 {
+    font-size: 1.1rem;
+    font-weight: 650 !important;
+}
+
+.panel-custom {
+    background-color: var(--vb-bg-panels) !important;
+}
+
+

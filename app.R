@@ -34,8 +34,12 @@ thematic::thematic_shiny()
 
 ui <- navbarPage(
   # set starting theme 
-  theme = bs_theme(version = 5,),
-  navbar_options = navbar_options(theme = "auto"),
+  # theme = bs_theme(version = 5,),
+  
+  theme = bs_theme(version = 5, bootswatch = "sandstone", 
+    bg = "#f7f0dc", fg = "#302d27",primary = "#85745c", secondary = "#302d27"),
+  
+  navbar_options = navbar_options(theme = "auto", underline = FALSE),
   # apply CSS styles 
   includeCSS("styles/styles.css"),
   # default starting page 
