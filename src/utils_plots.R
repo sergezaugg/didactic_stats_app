@@ -9,7 +9,8 @@
 # scatter plot
 make_data_scatterplot <- function(x, df_lines, colo = FALSE) {
   
-  fig <- ggplot(x) 
+  fig <- ggplot(x) +
+    theme(panel.grid = element_blank())
 
   if (colo) {
     fig <- fig + geom_point(aes(x = predictor, y = response, color = group), size = 1)
@@ -24,14 +25,15 @@ make_data_scatterplot <- function(x, df_lines, colo = FALSE) {
       aes(intercept = intercept, slope = slope), linewidth = 1)
     fig <- fig + theme(plot.margin = margin(t = 5, r = 56, b = 5, l = 5))
   }
-  
+
   return(fig)
   
 }
 
 # scatter plot of residuals
 make_residuals_plot <- function(df, res, colo = FALSE) {
-  fig <- ggplot(df) 
+  fig <- ggplot(df) + 
+    theme(panel.grid = element_blank())
 
   if (colo) {
     fig <- fig +
@@ -45,6 +47,6 @@ make_residuals_plot <- function(df, res, colo = FALSE) {
     fig <- fig + theme(plot.margin = margin(t = 5, r = 68, b = 5, l = 5))
   }
   
-  fig <- fig + geom_hline(yintercept = 0,linetype = "dashed",color = "#ff9900")
+  fig <- fig + geom_hline(yintercept = 0,linetype = "dashed")
   return(fig)
 }

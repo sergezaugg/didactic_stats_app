@@ -3,10 +3,9 @@
 # Author : Serge Zaugg
 # ---------------------------
 
-pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", betas_b = "", text = "") { 
-  
+pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", betas_b = "", text = "") {
   ns <- NS(id)
-  
+
   page <- tabPanel(
     title = title,
     fluidRow(
@@ -21,7 +20,7 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
           tags$hr(class = "divider-custom"),
           make_group_controls_ns("_b", "Group B", const_x = const_x, b = betas_b, ns = ns),
           tags$hr(class = "divider-custom"),
-          h5(paste0("Simulate ", title)), 
+          h5(paste0("Simulate ", title)),
           tags$p(text),
         )
       ),
@@ -32,39 +31,34 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
           class = "panel-custom",
           h5("Scatterplot, regression lines, residuals"),
           tags$hr(class = "divider-custom"),
-          
           fluidRow(
-            column(width = 6,
-                   selectInput(
-                     inputId = ns("dist_plot"),
-                     label = "Choose model",
-                     choices = c(
-                       "M1 (Null model)" = "m01",
-                       "M2 (Group effect)" = "m02",
-                       "M3 (Predictor effect)" = "m03",
-                       "M4 (Additive model)" = "m04",
-                       "M5 (Interaction model)" = "m05"
-                     ),
-                     selected = "m01",
-                   )
+            column(
+              width = 6,
+              selectInput(
+                inputId = ns("dist_plot"),
+                label = "Choose model",
+                choices = c(
+                  "M1 (Null model)" = "m01",
+                  "M2 (Group effect)" = "m02",
+                  "M3 (Predictor effect)" = "m03",
+                  "M4 (Additive model)" = "m04",
+                  "M5 (Interaction model)" = "m05"
+                ),
+                selected = "m01",
+              )
             ),
-            column(width = 6,
-                   tagList(
-                     tags$label("Group color"),
-                     checkboxInput(
-                       inputId = ns("show_color"),
-                       label = NULL,
-                       value = TRUE
-                     )
-                   )
-                   # checkboxInput(
-                   #   inputId = ns("show_color"),
-                   #   label = "Group color",
-                   #   value = TRUE
-                   # )     
+            column(
+              width = 6,
+              tagList(
+                tags$label("Group color"),
+                checkboxInput(
+                  inputId = ns("show_color"),
+                  label = NULL,
+                  value = TRUE
+                )
+              )
             )
           ),
-          
           plotOutput(
             outputId = ns("sel_scatter_plot"),
             height = "300px"
@@ -94,16 +88,3 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
   )
   return(page)
 }
-
-
-
-
-
-
-
-
-
-
-
-
-

@@ -9,6 +9,7 @@ library(tibble)
 library(ggplot2)
 library(shiny)
 library(bslib)
+library(thematic)
 # tell shiny where to find resources
 addResourcePath(prefix="contents", directoryPath="contents")
 # load own functions
@@ -29,45 +30,49 @@ thematic::thematic_shiny()
 
 #-----------------------------
 # Define UI  
-
-ui <- navbarPage(
-  # set starting theme 
-  theme = bs_theme(version = 5, bootswatch = "sandstone", 
-    bg = "#f7f0dc", fg = "#302d27",primary = "#85745c", secondary = "#302d27"),
-  navbar_options = navbar_options(theme = "auto", underline = FALSE),
+ui <- tagList(
   # apply CSS styles 
   includeCSS("styles/styles.css"),
-  # default starting page 
-  selected = ptext$x_same_ti,
-  # add custom title and logo
-  title = app_custom_title(),
-  # add version and (c) at bottom
-  app_footer(text = "v1.0.0 - © 2026 Serge Zaugg"),
-  
-  #  pages 
-  pages_ui_module(id = "x_same", 
-    const_x = TRUE, betas_a = c(-8,8,-8,8), betas_b = c(-8,8,-8,8),
-    title = ptext$x_same_ti, text = ptext$x_same_tx
-  ),
-  pages_ui_module(id = "x_uneq",
-    const_x = TRUE, betas_a = c(-8,8,-8,8), betas_b = c(-8,8,-8,8),
-    title = ptext$x_uneq_ti, text = ptext$x_uneq_tx
-  ),
-  pages_ui_module(id = "simpso",
-    const_x = TRUE, betas_a = c(-8,-2,-8,-6), betas_b = c(2, 8, -8, -6),
-    title = ptext$simpso_ti, text = ptext$simpso_tx
-  ),
-  pages_ui_module(id = "x_free",
-    const_x = FALSE, betas_a = c(-8,8,-8,8), betas_b = c(-8,8,-8,8),
-    title = ptext$x_free_ti, text = ptext$x_free_tx
-  ),
-  page_summary,
-  page_about,
-  # elements right of navbar
-  nav_spacer(),
-  nav_item(app_custom_theme_title("Theme")),
-  nav_item(input_dark_mode(mode = "dark")),
-  
+    
+  ui <- navbarPage(
+    theme = bs_theme(version = 5, 
+      bootswatch = "cerulean", 
+      primary = "#B5A18B", secondary = "#B5A18B",
+      bg = "#EBE3DA", fg = "#191612"
+    ),
+    navbar_options = navbar_options(theme = "auto", underline = TRUE),
+    # default starting page 
+    selected = ptext$x_same_ti,
+    # add custom title and logo
+    title = app_custom_title(),
+    # add version and (c) at bottom
+    app_footer(text = "v1.0.1 - © 2026 Serge Zaugg"),
+    
+    #  pages 
+    pages_ui_module(id = "x_same", 
+      const_x = TRUE, betas_a = c(-8,8,-8,8), betas_b = c(-8,8,-8,8),
+      title = ptext$x_same_ti, text = ptext$x_same_tx
+    ),
+    pages_ui_module(id = "x_uneq",
+      const_x = TRUE, betas_a = c(-8,8,-8,8), betas_b = c(-8,8,-8,8),
+      title = ptext$x_uneq_ti, text = ptext$x_uneq_tx
+    ),
+    pages_ui_module(id = "simpso",
+      const_x = TRUE, betas_a = c(-8,-2,-8,-6), betas_b = c(2, 8, -8, -6),
+      title = ptext$simpso_ti, text = ptext$simpso_tx
+    ),
+    pages_ui_module(id = "x_free",
+      const_x = FALSE, betas_a = c(-8,8,-8,8), betas_b = c(-8,8,-8,8),
+      title = ptext$x_free_ti, text = ptext$x_free_tx
+    ),
+    page_summary,
+    page_about,
+    # elements right of navbar
+    nav_spacer(),
+    nav_item(app_custom_theme_title("Theme")),
+    nav_item(input_dark_mode(mode = "dark")),
+    
+  )
 )
 
 #-----------------------------
