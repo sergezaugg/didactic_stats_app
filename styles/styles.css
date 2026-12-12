@@ -37,6 +37,10 @@
   margin-bottom: 11px;
 }
 
+h6 {
+    font-size: 1.1rem;
+    font-weight: 650 !important;
+}
 
 
 
@@ -45,20 +49,81 @@ overrides
 ========================= */
  
 :root {
-    --vb-bg-panels: #E2DCCF; 
+    --vb-bg-panels: #EBE3DA; 
+    --vb-border: #CFC5B8; 
 }
 
 [data-bs-theme="dark"] {
-    --vb-bg-panels: #302d27;
+    --vb-bg-panels: #191612;
+    --vb-border: #514840; 
 }
-
-h6 {
-    font-size: 1.1rem;
-    font-weight: 650 !important;
-}
-
 .panel-custom {
     background-color: var(--vb-bg-panels) !important;
+    border: 1px solid var(--vb-border) !important;
 }
+
+
+/* =========================
+LIGHT MODE — WARM STONE
+========================= */
+   
+[data-bs-theme='light'] h6 {
+    font-size: 1.1rem;
+    color: rgb(57, 51, 46);
+    font-weight: 650;
+}
+
+[data-bs-theme='light'] {
+  --bs-body-bg: rgb(247, 242, 237);
+  --bs-body-color: rgb(57, 51, 46);
+  --bs-heading-color: var(--bs-body-color);
+}
+
+[data-bs-theme="light"] .card {
+  --bs-card-bg: rgb(255, 255, 255);
+  --bs-card-border-color: #CFC5B8;
+}
+
+[data-bs-theme="light"] .well {
+  background-color: #EBE3DA;
+  color: var(--bs-body-color);
+}
+
+
+/* =========================
+DARK MODE — WARM CHARCOAL
+========================= */
+
+[data-bs-theme='dark'] h6 {
+    font-size: 1.1rem;
+    color: rgb(216, 208, 197);
+    font-weight: 650;
+}
+
+[data-bs-theme='dark'] {
+  --bs-body-bg: rgb(8, 5, 00);
+  --bs-body-color: rgb(216, 208, 197);
+  --bs-heading-color: var(--bs-body-color);
+}
+
+[data-bs-theme="dark"] .card {
+  --bs-card-bg: rgb(48, 43, 39);
+  --bs-card-border-color: #514840;
+}
+
+[data-bs-theme="dark"] .well {
+  background-color: #191612;
+  color: var(--bs-body-color);
+}
+
+
+
+
+
+
+
+
+
+
 
 

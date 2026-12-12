@@ -32,13 +32,22 @@ thematic::thematic_shiny()
 # Define UI  
 
 ui <- navbarPage(
-  # set starting theme 
-  theme = bs_theme(version = 5,
-    bg = "#f7f0dc", fg = "#302d27",primary = "#85745c", secondary = "#302d27"),
   
-  navbar_options = navbar_options(theme = "auto", underline = FALSE),
   # apply CSS styles 
   includeCSS("styles/styles.css"),
+  
+  # set starting theme 
+  # theme = bs_theme(version = 5,
+  #   bg = "#f7f0dc", fg = "#302d27",primary = "#85745c", secondary = "#302d27"),
+  
+  theme = bs_theme(version = 5, 
+    bootswatch = "cerulean", 
+    primary = "#B5A18B", secondary = "#B5A18B",
+    bg = "#EBE3DA", fg = "#191612"
+  ),
+  
+  navbar_options = navbar_options(theme = "auto", underline = FALSE),
+
   # default starting page 
   selected = ptext$x_same_ti,
   # add custom title and logo
