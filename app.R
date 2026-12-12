@@ -34,8 +34,8 @@ thematic::thematic_shiny()
 
 ui <- navbarPage(
   # set starting theme 
-  # theme = bs_theme(version = 5, bg = "#000000", fg = "#ffffff", primary = "#ccddff", secondary = "#334477"),
   theme = bs_theme(version = 5,),
+  navbar_options = navbar_options(theme = "auto"),
   # apply CSS styles 
   includeCSS("styles/styles.css"),
   # default starting page 
@@ -45,7 +45,6 @@ ui <- navbarPage(
   # add version and (c) at bottom
   app_footer(),
   
-  navbar_options = navbar_options(theme = "auto"),
  
   #  pages 
   pages_ui_module(id = "x_same", 
@@ -69,7 +68,7 @@ ui <- navbarPage(
   # elements right of navbar
   nav_spacer(),
   nav_item(app_custom_theme_title("Theme")),
-  nav_item(input_dark_mode(mode = "light")),
+  nav_item(input_dark_mode(mode = "dark")),
   
 )
 
