@@ -2,7 +2,7 @@
 /* Main container */
 .container-fluid {
   margin-top: 0;
-  margin-bottom: 30px;
+  margin-bottom: 5px;
   min-width: 1400px;
   max-width: 1600px;
   margin-left: auto;
@@ -28,7 +28,7 @@
 .panel-custom {
   padding: 15px;
   border-radius: 5px;
-  height: 700px;
+  height: 760px;
 }
 
 /* Dividers */
