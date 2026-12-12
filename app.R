@@ -40,15 +40,13 @@ ui <- tagList(
       primary = "#B5A18B", secondary = "#B5A18B",
       bg = "#EBE3DA", fg = "#191612"
     ),
-    
     navbar_options = navbar_options(theme = "auto", underline = TRUE),
-  
     # default starting page 
     selected = ptext$x_same_ti,
     # add custom title and logo
     title = app_custom_title(),
     # add version and (c) at bottom
-    app_footer(text = "v1.0.0 - © 2026 Serge Zaugg"),
+    app_footer(text = "v1.0.1 - © 2026 Serge Zaugg"),
     
     #  pages 
     pages_ui_module(id = "x_same", 
