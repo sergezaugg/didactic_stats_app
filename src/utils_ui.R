@@ -11,9 +11,9 @@ app_custom_title <- function() {
   )
 }
 
-app_footer <- function() {
+app_footer <- function(text) {
   tags$div(
-    "v0.10.4 - © 2026 Serge Zaugg",
+    text,
     class = "app-footer"
   )
 }

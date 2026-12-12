@@ -26,8 +26,6 @@
 
 /* Module panels*/
 .panel-custom {
-  /*background-color: #330022; */
-  background-color: #001139; 
   padding: 15px;
   border-radius: 5px;
   height: 700px;
@@ -40,12 +38,30 @@
 }
 
 
-/* Header colors */
-h5 {
-  /* color: #FFDDCC !important;  */
-  color: #77bbff !important;
-  
+
+
+/* =========================
+overrides
+========================= */
+ 
+:root {
+    --vb-bg-panels: #E2DCCF; 
+   
 }
 
+[data-bs-theme="dark"] {
+    --vb-bg-panels: #191612;
+   
+}
+
+
+h6 {
+    font-size: 1.1rem;
+    font-weight: 650 !important;
+}
+
+.panel-custom {
+    background-color: var(--vb-bg-panels) !important;
+}
 
 
