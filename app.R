@@ -26,12 +26,16 @@ source("src/pages_server_module.R")
 source("styles/styles.R")
 
 
+# Enable automatic ggplot theming
+thematic::thematic_shiny()
+
 #-----------------------------
 # Define UI  
 
 ui <- navbarPage(
   # set starting theme 
-  theme = themes_li$custom_cold,
+  # theme = bs_theme(version = 5, bg = "#000000", fg = "#ffffff", primary = "#ccddff", secondary = "#334477"),
+  theme = bs_theme(version = 5,),
   # apply CSS styles 
   includeCSS("styles/styles.css"),
   # default starting page 
@@ -40,6 +44,8 @@ ui <- navbarPage(
   title = app_custom_title(),
   # add version and (c) at bottom
   app_footer(),
+  
+  navbar_options = navbar_options(theme = "auto"),
  
   #  pages 
   pages_ui_module(id = "x_same", 
@@ -59,7 +65,11 @@ ui <- navbarPage(
     title = ptext$x_free_ti, text = ptext$x_free_tx
   ),
   page_summary,
-  page_about
+  page_about,
+  # elements right of navbar
+  nav_spacer(),
+  nav_item(app_custom_theme_title("Theme")),
+  nav_item(input_dark_mode(mode = "light")),
   
 )
 
