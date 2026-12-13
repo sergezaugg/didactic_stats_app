@@ -5,8 +5,8 @@
 
 # Global categorical palette
 app_palette <- c(
-  "A" = "#ffA300",
-  "B" = "#008Eff",
+  "A" = "#ff9900",
+  "B" = "#0088ee",
   "C" = "#A4009B",
   "D" = "#009A5B"
 )
