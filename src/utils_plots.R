@@ -60,7 +60,7 @@ make_residuals_plot <- function(df, res, colo = FALSE) {
     fig <- fig +  
       geom_point(aes(x = predictor, y = res), size = 1) +
       labs(x = "Predictor", y = "Residuals") 
-    fig <- fig + theme(plot.margin = margin(t = 5, r = 68, b = 5, l = 5))
+    fig <- fig + theme(plot.margin = margin(t = 5, r = 56, b = 5, l = 5))
   }
   
   fig <- fig + geom_hline(yintercept = 0,linetype = "dashed")
