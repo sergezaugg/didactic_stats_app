@@ -39,6 +39,8 @@ dim(df_sim_data)
 li_models_by_obj_type <- fit_regression_models(df = df_sim_data)
 names(li_models_by_obj_type)
 
+li_models_by_obj_type$df_tables
+
 # put model at first level of list
 li_models_by_modeltype <- re_organize_list(li_models_by_obj_type)
 names(li_models_by_modeltype)
@@ -57,7 +59,7 @@ names(li_plots_by_model_type)
 
 
 
-
+li_plots_by_model_type$m03$df_plots
 
 
 
