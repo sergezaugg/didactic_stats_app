@@ -23,6 +23,7 @@
 # renv::snapshot()
 
 lock <- renv::lockfile_read("renv.lock")
+
 c(
   tidyverse = "tidyverse" %in% names(lock$Packages),
   ragg = "ragg" %in% names(lock$Packages),

@@ -92,9 +92,14 @@ make_all_plots <- function(df, models, colo){
   
   # 
   df_plt <- list(
-    m01  = data.frame(group = groups, intercept = coefs$m01["(Intercept)"],  slope = 0),
+    m01  = data.frame(group = groups, intercept = unname(coefs$m01["(Intercept)"]),  slope = 0),
     m02  = data.frame(group = groups, intercept = coefs$m02[paste0("group", groups)], slope = 0),
-    m03  = data.frame(group = groups, intercept = coefs$m03["(Intercept)"],  slope = coefs$m03["predictor"]),
+    # adjusted, to remove warning and automated padding of constant values during df generation
+    m03  = data.frame(
+      group     = groups, 
+      intercept = rep(unname(coefs$m03["(Intercept)"]), length(groups)),
+      slope     = rep(unname(coefs$m03["predictor"]), length(groups))
+      ),
     m04  = data.frame(group = groups, intercept = coefs$m04[paste0("group", groups)], slope = coefs$m04["predictor"]),
     m05  = data.frame(group = groups, intercept = coefs$m05[paste0("group", groups)], slope = coefs$m05[paste0("predictor:group", groups)])
   )
