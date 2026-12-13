@@ -3,6 +3,20 @@
 # Author : Serge Zaugg
 # ---------------------------
 
+# Global categorical palette
+app_palette <- c(
+  "A" = "#ffA300",
+  "B" = "#008Eff",
+  "C" = "#A4009B",
+  "D" = "#009A5B"
+)
+
+# Reusable ggplot scale
+scale_colour_app <- function(...) {
+  scale_colour_manual(values = app_palette, ...)
+}
+
+
 # ---------------------------
 # main plot functions
 
@@ -10,8 +24,9 @@
 make_data_scatterplot <- function(x, df_lines, colo = FALSE) {
   
   fig <- ggplot(x) +
-    theme(panel.grid = element_blank())
-
+    theme(panel.grid = element_blank()) +
+    scale_colour_app()
+  
   if (colo) {
     fig <- fig + geom_point(aes(x = predictor, y = response, color = group), size = 1)
     fig <- fig + labs(x = "Predictor", y = "Response", group = "Group")
@@ -33,7 +48,8 @@ make_data_scatterplot <- function(x, df_lines, colo = FALSE) {
 # scatter plot of residuals
 make_residuals_plot <- function(df, res, colo = FALSE) {
   fig <- ggplot(df) + 
-    theme(panel.grid = element_blank())
+    theme(panel.grid = element_blank()) +
+    scale_colour_app()
 
   if (colo) {
     fig <- fig +
