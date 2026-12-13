@@ -2,6 +2,7 @@
 # Description : startup smoke test
 # Author : Serge Zaugg
 # testthat::test_dir("tests")
+# testthat::test_file("tests/test-app-startup.R")
 # ---------------------------
 test_that("Shiny app starts successfully", {
   
