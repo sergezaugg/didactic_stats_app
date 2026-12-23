@@ -24,16 +24,15 @@ scale_colour_app <- function(...) {
 make_data_scatterplot <- function(x, df_lines, colo = FALSE) {
   
   fig <- ggplot(x) +
-    theme(panel.grid = element_blank()) +
-    scale_colour_app()
+    theme(panel.grid = element_blank()) 
+    
   
   if (colo) {
-    fig <- fig + geom_point(aes(x = predictor, y = response, color = group), size = 1)
+    fig <- fig + geom_point(aes(x = predictor, y = response, color = group))
     fig <- fig + labs(x = "Predictor", y = "Response", group = "Group")
     fig <- fig + geom_abline(data = df_lines,
-      aes(intercept = intercept, slope = slope, 
-          # color = group
-          ), linewidth = 1)
+      aes(intercept = intercept, slope = slope), linewidth = 1) +
+      scale_colour_app()
     fig <- fig + theme(plot.margin = margin(t = 5, r = 5, b = 5, l = 5))
   } else {
     fig <- fig + geom_point(aes(x = predictor, y = response)) 
@@ -50,17 +49,17 @@ make_data_scatterplot <- function(x, df_lines, colo = FALSE) {
 # scatter plot of residuals
 make_residuals_plot <- function(df, res, colo = FALSE) {
   fig <- ggplot(df) + 
-    theme(panel.grid = element_blank()) +
-    scale_colour_app()
+    theme(panel.grid = element_blank()) 
 
   if (colo) {
     fig <- fig +
-      geom_point(aes(x = predictor, y = res, color = group), size = 1 ) +
-      labs(x = "Predictor", y = "Residuals", group = "Group")
+      geom_point(aes(x = predictor, y = res, color = group) ) +
+      labs(x = "Predictor", y = "Residuals", group = "Group") +
+      scale_colour_app()
     fig <- fig + theme(plot.margin = margin(t = 5, r = 5, b = 5, l = 5))
   } else {
     fig <- fig +  
-      geom_point(aes(x = predictor, y = res), size = 1) +
+      geom_point(aes(x = predictor, y = res)) +
       labs(x = "Predictor", y = "Residuals") 
     fig <- fig + theme(plot.margin = margin(t = 5, r = 56, b = 5, l = 5))
   }
