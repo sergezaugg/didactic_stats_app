@@ -37,6 +37,9 @@ c(
 # renv::snapshot() # Update renv.lock (uses static code analysis, not the packages currently loaded)
 # renv::activate()
 # renv::restore()  # Restore packages from renv.lock
+
+
+# renv::deactivate()
 # ---------------------------
 
 # install.packages("styler")
