@@ -71,7 +71,7 @@ page_summary <- tabPanel(
           tags$div(
             tags$p(HTML("\\(Y_i\\): response")),
             tags$p(HTML("\\(X_i\\): continuous predictor")),
-            tags$p(HTML("\\(G_i\\): group indicator (0 or 1)")),
+            tags$p(HTML("\\(G_i\\): group indicator")),
             tags$p(HTML("\\(\\varepsilon_i \\sim \\mathcal{N}(0,\\sigma^2)\\): residual error"))
           )
         )

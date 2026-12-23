@@ -31,7 +31,9 @@ make_data_scatterplot <- function(x, df_lines, colo = FALSE) {
     fig <- fig + geom_point(aes(x = predictor, y = response, color = group), size = 1)
     fig <- fig + labs(x = "Predictor", y = "Response", group = "Group")
     fig <- fig + geom_abline(data = df_lines,
-      aes(intercept = intercept, slope = slope, color = group), linewidth = 1)
+      aes(intercept = intercept, slope = slope, 
+          # color = group
+          ), linewidth = 1)
     fig <- fig + theme(plot.margin = margin(t = 5, r = 5, b = 5, l = 5))
   } else {
     fig <- fig + geom_point(aes(x = predictor, y = response)) 
