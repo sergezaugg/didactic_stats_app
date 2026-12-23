@@ -18,7 +18,7 @@ page_about <- tabPanel(
           In my work, I was often asked to explain how regression works to non-statisticians,
           but of course in '3 minutes' because everyone is 'ultra busy'.
           I would then draw some ugly sketches on a sheet of paper, which was sometimes more confusing than useful.
-          This app fills the gap by providing quick nicely formatted explanatory material.
+          This app fills the gap by providing interactive explanatory material.
           "
         )
       )

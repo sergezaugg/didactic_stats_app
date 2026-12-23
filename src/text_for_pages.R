@@ -10,11 +10,11 @@ ptext <- list(
   x_same_ti = "Randomized Experiment", 
   x_same_tx = "This simulates an experiment where predictor (covariate) is evenly 
   distributed across both groups via randomization.
-  The predictor may have an association to response and then adjusting for it is adecquate.",
+  The predictor may have an association to response and then adjusting for it is adequate.",
   
   x_uneq_ti = "Observational Data", 
   x_uneq_tx = "This simulates observational data where predictor (covariate) 
-  is diferent between both groups.
+  is different between both groups.
   Failing to adjust for predictor or group may lead to biased estimates.",
   
   simpso_ti = "Simpson's Paradox", 
