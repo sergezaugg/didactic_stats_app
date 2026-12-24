@@ -7,8 +7,8 @@
 ## 1. Build image 
 
 ```
-docker build --no-cache -t didactic-stats-app:v0.0.0 -f docker/v3/Dockerfile .
-docker build            -t didactic-stats-app:v0.0.0 -f docker/v3/Dockerfile .
+docker build --no-cache -t didactic-stats-app:v0.0.0 -f docker/Dockerfile .
+docker build            -t didactic-stats-app:v0.0.0 -f docker/Dockerfile .
 ```
 
 ## 2. Usage 
