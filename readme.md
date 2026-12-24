@@ -17,7 +17,7 @@ assessing their suitability for each scenario through visualisations and summary
 [Docker readme here](docker/readme.md)
 
 ### Dependencies
-- Tested with : R-4.5.1, R-4.5.2, R-4.5.3
+- Tested with : R-4.6.2
 - tidyverse · shiny · bslib · thematic (+ other deps as frozen in renv.lock)
 
 
