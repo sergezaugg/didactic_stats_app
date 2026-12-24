@@ -102,7 +102,7 @@ DARK MODE — WARM CHARCOAL
 
 [data-bs-theme='dark'] {
   --bs-body-bg: rgb(8, 5, 00);
-  --bs-body-color: rgb(216, 208, 197);
+  --bs-body-color: #FAFAEA;
   --bs-heading-color: var(--bs-body-color);
 }
 

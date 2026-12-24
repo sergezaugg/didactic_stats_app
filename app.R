@@ -28,7 +28,6 @@ source("styles/styles.R")
 # Enable automatic ggplot theming
 thematic::thematic_shiny()
 ggplot2::theme_set(theme_linedraw())
-# ggplot2::theme_set(theme_bw())
 
 #-----------------------------
 # Define UI
