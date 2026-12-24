@@ -28,7 +28,7 @@ make_data_scatterplot <- function(x, df_lines, colo = FALSE) {
     
   if (colo) {
     # intentional code error to test it tests work ;-)
-    # 44=caca
+    44=caca
     
     fig <- fig + geom_point(aes(x = predictor, y = response, color = group))
     fig <- fig + labs(x = "Predictor", y = "Response", group = "Group")
