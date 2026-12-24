@@ -13,10 +13,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libwebp-dev \
     libwebpdemux2 \
     libwebpmux3 \
-    #libuv1 \
-    libuv1-dev \
+    libuv1 \
+    #libuv1-dev \
     libcurl4-openssl-dev \
-    curl \
+    #curl \
     && rm -rf /var/lib/apt/lists/*
 
 # Remove default Shiny examples
