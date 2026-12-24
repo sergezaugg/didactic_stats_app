@@ -1,0 +1,31 @@
+# Git
+.git
+.gitignore
+
+# R / RStudio
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# renv
+renv/library
+renv/staging
+renv/cache
+renv/
+.Rprofile
+.git/
+
+.Rproj.user
+renv/library/
+renv/staging/
+renv/sandbox/
+renv/python/
+.git/
+.github/
+__pycache__/
+*.pyc
+.DS_Store
+
+

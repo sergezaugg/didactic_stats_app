@@ -1,14 +1,14 @@
 # Docker - Build and Usage quick guide
 
-* Docker command below are to build and use this specific repo and not generally valid for any Docker project
+* Docker command below are to build and use this specific repo
 * To build locally you should install **Docker Desktop**
 * Go to root-dir of this repo (relative paths used during build)
 
 ## 1. Build image 
 
 ```
-docker build --no-cache -t didactic-stats-app:v0.0.0 -f docker/v2/Dockerfile .
-docker build            -t didactic-stats-app:v0.0.0 -f docker/v2/Dockerfile .
+docker build --no-cache -t didactic-stats-app:v0.0.0 -f docker/v3/Dockerfile .
+docker build            -t didactic-stats-app:v0.0.0 -f docker/v3/Dockerfile .
 ```
 
 ## 2. Usage 
