@@ -8,35 +8,29 @@ page_summary <- tabPanel(
   fluidRow(
     column(
       width = 4,
-      div(  
+      div(
         h5("Conventional coefficients"),
         tags$hr(class = "divider-custom"),
         class = "panel-custom",
         withMathJax(
           tags$div(
-            
             h6("M1 (Null model)"),
             HTML("$$Y_i = \\color{#0088ee}{\\beta_0} + \\varepsilon_i$$"),
-            
             h6("M2 (Group effect)"),
             HTML("$$Y_i = \\color{#0088ee}{\\beta_0} + \\color{#0088ee}{\\beta_1} G_i + \\varepsilon_i$$"),
-            
             h6("M3 (Predictor effect)"),
             HTML("$$Y_i = \\color{#0088ee}{\\beta_0}                                 + \\color{#0088ee}{\\beta_2} X_i + \\varepsilon_i$$"),
-            
             h6("M4 (Additive model)"),
             HTML("$$Y_i = \\color{#0088ee}{\\beta_0} + \\color{#0088ee}{\\beta_1} G_i + \\color{#0088ee}{\\beta_2} X_i  + \\varepsilon_i$$"),
-            
             h6("M5 (Interaction model)"),
             HTML("$$Y_i = \\color{#0088ee}{\\beta_0} + \\color{#0088ee}{\\beta_1} G_i + \\color{#0088ee}{\\beta_2} X_i  + \\color{#0088ee}{\\beta_3} X_i G_i + \\varepsilon_i$$")
           )
         )
       )
     ),
-    
     column(
       width = 4,
-      div(  
+      div(
         h5("Per-group coefficients"),
         tags$hr(class = "divider-custom"),
         class = "panel-custom",
@@ -44,23 +38,18 @@ page_summary <- tabPanel(
           tags$div(
             h6("M1 (not applicable)"),
             HTML("$$ $$"),
-
             h6("M2"),
             HTML("$$Y_i = \\color{#0088ee}{\\beta_{1a}} G_{i,a} + \\color{#0088ee}{\\beta_{1b}} G_{i,b} + \\varepsilon_i$$"),
-            
             h6("M3 (not applicable)"),
             HTML("$$ $$"),
-            
             h6("M4"),
             HTML("$$Y_i = \\color{#0088ee}{\\beta_{1a}} G_{i,a} + \\color{#0088ee}{\\beta_{1b}} G_{i,b} + \\color{#0088ee}{\\beta_2} X_i + \\varepsilon_i$$"),
-            
             h6("M5"),
             HTML("$$Y_i = \\color{#0088ee}{\\beta_{1a}} G_{i,a} + \\color{#0088ee}{\\beta_{1b}} G_{i,b} + \\color{#0088ee}{\\beta_{2a}} X_i G_{i,a} + \\color{#0088ee}{\\beta_{2b}} X_i G_{i,b} + \\varepsilon_i$$")
           )
         )
       )
     ),
-    
     column(
       width = 4,
       div(

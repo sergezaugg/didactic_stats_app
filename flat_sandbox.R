@@ -3,28 +3,18 @@
 # Author : Serge Zaugg
 # ---------------------------
 
-# renv cheatsheet
-# renv::init()
-# renv::status()   # Check whether lockfile and library are synchronised
-# renv::snapshot() # Update renv.lock (uses static code analysis, not the packages currently loaded)
-# renv::activate()
-# renv::restore()  # Restore packages from renv.lock
 
-# renv::install("testthat")
-# renv::install("shinytest2")
-# renv::remove("testthat")
-# renv::remove("shinytest2")
+renv::status() # Check whether lockfile and library are synchronised
+renv::snapshot() # Update renv.lock (uses static code analysis, not the packages currently loaded)
+renv::restore() # Restore packages from renv.lock
 
-# renv::clean()
-# renv::snapshot()
-# renv::deactivate()
+renv::update()
 
+renv::settings$ignored.packages(c("testthat", "shinytest2"))
+renv::snapshot()
 
-# renv::settings$ignored.packages(c("testthat", "shinytest2"))
-# renv::snapshot()
-
+# check
 lock <- renv::lockfile_read("renv.lock")
-
 c(
   tidyverse = "tidyverse" %in% names(lock$Packages),
   ragg = "ragg" %in% names(lock$Packages),
@@ -33,13 +23,20 @@ c(
 )
 
 
+# renv::clean()
+# renv::init()
+# renv::activate()
+# renv::deactivate()
 
-
-
+# renv::install("testthat")
+# renv::install("shinytest2")
+# renv::remove("testthat")
+# renv::remove("shinytest2")
 
 
 # ---------------------------
 # install.packages("styler")
+styler::style_dir(path = ".", filetype = "R")
 # styler::style_file("pages/page_x_same.R")
 # styler::style_file("pages/page_x_free.R")
 # styler::style_file("pages/page_x_uneq.R")
@@ -49,6 +46,3 @@ c(
 # styler::style_file("pages/text_for_pages.R")
 # styler::style_file("pages/page_summary.R")
 # styler::style_file("src/pages_ui_module.R")
-
-
-

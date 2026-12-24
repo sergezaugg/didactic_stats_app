@@ -7,7 +7,7 @@ app_custom_title <- function() {
   tags$span(
     style = "display: inline-flex; align-items: center; gap: 10px;",
     tags$img(src = "contents/z_logo_gold.png", height = "30px"),
-    tags$span("Applied Stats Playground")
+    tags$span("Applied Regression Playground")
   )
 }
 
@@ -46,13 +46,13 @@ make_group_controls_ns <- function(group, title, const_x = FALSE, b, ns) {
         } else {
           tagList( # needed for shiny - tagList() groups multiple Shiny UI elements into one object
             sliderInput(
-              inputId = ns(paste0("xmin", group)), 
+              inputId = ns(paste0("xmin", group)),
               label = "xmin",
               min = -1.0, max = 0.0, value = -0.5, step = 0.1,
               ticks = FALSE
             ),
             sliderInput(
-              inputId = ns(paste0("xmax", group)), 
+              inputId = ns(paste0("xmax", group)),
               label = "xmax",
               min = 0.0, max = 1.0, value = 0.5, step = 0.1,
               ticks = FALSE
@@ -63,18 +63,14 @@ make_group_controls_ns <- function(group, title, const_x = FALSE, b, ns) {
       column(
         width = 4,
         sliderInput(
-          inputId = ns(paste0("b0", group)), 
-          label = "β₀", min = b[1], max = b[2], value = (b[1]+b[2])/2, ticks = FALSE),
+          inputId = ns(paste0("b0", group)),
+          label = "β₀", min = b[1], max = b[2], value = (b[1] + b[2]) / 2, ticks = FALSE
+        ),
         sliderInput(
-          inputId = ns(paste0("b1", group)), 
-          label = "β₁", min = b[3], max = b[4], value = (b[3]+b[4])/2, ticks = FALSE)
+          inputId = ns(paste0("b1", group)),
+          label = "β₁", min = b[3], max = b[4], value = (b[3] + b[4]) / 2, ticks = FALSE
+        )
       )
     )
   )
 }
-
-
-
-
-
-

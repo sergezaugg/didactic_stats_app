@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        r-version: ['4.5.1', '4.5.2', '4.5.3']
+        r-version: ['4.6.1', '4.6.2']
 
     steps:
       - name: Checkout repository
@@ -35,5 +35,9 @@ jobs:
 
       - name: Run testthat
         run: |
-          Rscript -e 'testthat::test_file("tests/test-app-startup.R")'
-          Rscript -e 'testthat::test_file("tests/test-server-workflow.R")'
+          Rscript -e 'testthat::test_file("tests/test-server-workflow.R", stop_on_failure = TRUE)'
+          Rscript -e 'testthat::test_file("tests/test-app-startup.R", stop_on_failure = TRUE)'
+          Rscript -e 'testthat::test_file("tests/test-app-pages.R", stop_on_failure = TRUE)'
+          
+          
+          

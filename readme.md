@@ -1,8 +1,8 @@
-# Applied Stats Playground
+# Applied Regression Playground
 
 [![Shiny tests](https://github.com/sergezaugg/didactic_stats_app/actions/workflows/Rtests.yml/badge.svg)](https://github.com/sergezaugg/didactic_stats_app/actions/workflows/Rtests.yml)
 [![Docker build](https://github.com/sergezaugg/didactic_stats_app/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/sergezaugg/didactic_stats_app/actions/workflows/docker-publish.yml)
-![R](https://img.shields.io/badge/R-4.5.1--4.5.3-blue?logo=r&logoColor=white)
+![R](https://img.shields.io/badge/R-4.6.2-blue?logo=r&logoColor=white)
 [![GitHub tag](https://img.shields.io/github/v/tag/sergezaugg/didactic_stats_app)](https://github.com/sergezaugg/didactic_stats_app/tags)
 ![License](https://img.shields.io/badge/license-MIT-green)
 [![Deployed on Posit Connect Cloud](https://img.shields.io/badge/Deployed%20on-Posit%20Connect%20Cloud-blue?logo=posit&logoColor=white)](https://serge-zaugg-jjdd0hpbdapyc.share.connect.posit.cloud/)
@@ -17,7 +17,7 @@ assessing their suitability for each scenario through visualisations and summary
 [Docker readme here](docker/readme.md)
 
 ### Dependencies
-- Tested with : R-4.5.1, R-4.5.2, R-4.5.3
+- Tested with : R-4.6.2
 - tidyverse · shiny · bslib · thematic (+ other deps as frozen in renv.lock)
 
 
@@ -32,20 +32,11 @@ Open repo in Rstudio as a project (e.g. double-click **didactic_stats_app.Rproj*
 
 Easiest is to open app.R and then use the "Run app" button
 
-For more control, use Rstudio's terminal and do
+For more control, use Rstudio's terminal 
 
 ```bash
-Rscript --no-init-file -e "shiny::runApp(launch.browser = TRUE)"
+Rscript --no-init-file -e "shiny::runApp(launch.browser = TRUE, port = 3838, host = '127.0.0.1')"
 ```
-
-More arguments can be provided, e.g.:
-
-```bash
-Rscript --vanilla -e "shiny::runApp(launch.browser = TRUE, port = 3838, host = '127.0.0.1')"
-```
-
-
-
 
 ### Project Structure
 
