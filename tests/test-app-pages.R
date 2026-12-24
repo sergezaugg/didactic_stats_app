@@ -1,5 +1,5 @@
 # ---------------------------
-# Description : startup smoke test
+# Description : per-pages smoke test
 # Author : Serge Zaugg
 # testthat::test_dir("tests")
 # testthat::test_file("tests/test-app-pages.R")
@@ -12,6 +12,8 @@ library(ggplot2)
 library(shiny)
 library(bslib)
 library(thematic)
+source("../src/text_for_pages.R")
+
 
 test_that("Test if all interactive pages load", {
   
