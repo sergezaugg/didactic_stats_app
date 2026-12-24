@@ -4,16 +4,16 @@
 # ---------------------------
 
 
-renv::status()   # Check whether lockfile and library are synchronised
+renv::status() # Check whether lockfile and library are synchronised
 renv::snapshot() # Update renv.lock (uses static code analysis, not the packages currently loaded)
-renv::restore()  # Restore packages from renv.lock
+renv::restore() # Restore packages from renv.lock
 
 renv::update()
 
 renv::settings$ignored.packages(c("testthat", "shinytest2"))
 renv::snapshot()
 
-# check 
+# check
 lock <- renv::lockfile_read("renv.lock")
 c(
   tidyverse = "tidyverse" %in% names(lock$Packages),
@@ -34,25 +34,15 @@ c(
 # renv::remove("shinytest2")
 
 
-
-
-
-
-
-
-
-
 # ---------------------------
 # install.packages("styler")
-styler::style_file("pages/page_x_same.R")
-styler::style_file("pages/page_x_free.R")
-styler::style_file("pages/page_x_uneq.R")
-styler::style_file("src/utils_plots.R")
-styler::style_file("src/utils_ui.R")
-styler::style_file("src/utils_ui.R")
-styler::style_file("pages/text_for_pages.R")
-styler::style_file("pages/page_summary.R")
-styler::style_file("src/pages_ui_module.R")
-
-
-
+styler::style_dir(path = ".", filetype = "R")
+# styler::style_file("pages/page_x_same.R")
+# styler::style_file("pages/page_x_free.R")
+# styler::style_file("pages/page_x_uneq.R")
+# styler::style_file("src/utils_plots.R")
+# styler::style_file("src/utils_ui.R")
+# styler::style_file("src/utils_ui.R")
+# styler::style_file("pages/text_for_pages.R")
+# styler::style_file("pages/page_summary.R")
+# styler::style_file("src/pages_ui_module.R")
