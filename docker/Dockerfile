@@ -1,7 +1,7 @@
 #------------------------
 # Applied Stats Playground — Dockerfile
 # Author: Serge Zaugg
-# Purpose: Build and run the R Shiny application
+# Purpose: Build Docker image of the R Shiny application
 #------------------------
 
 FROM rocker/shiny:4.6.2
@@ -14,9 +14,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libwebpdemux2 \
     libwebpmux3 \
     libuv1 \
-    #libuv1-dev \
     libcurl4-openssl-dev \
-    #curl \
     && rm -rf /var/lib/apt/lists/*
 
 # Remove default Shiny examples
