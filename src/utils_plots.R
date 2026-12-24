@@ -31,7 +31,7 @@ make_data_scatterplot <- function(x, df_lines, colo = FALSE) {
     # 44=caca
     
     fig <- fig + geom_point(aes(x = predictor, y = response, color = group))
-    fig <- fig + labs(x = "Predictor", y = "Response", group = "Group")
+    fig <- fig + labs(x = "Predictor", y = "Response")
     fig <- fig + geom_abline(data = df_lines,
       aes(intercept = intercept, slope = slope), linewidth = 1) +
       scale_colour_app()
@@ -56,7 +56,7 @@ make_residuals_plot <- function(df, res, colo = FALSE) {
   if (colo) {
     fig <- fig +
       geom_point(aes(x = predictor, y = res, color = group) ) +
-      labs(x = "Predictor", y = "Residuals", group = "Group") +
+      labs(x = "Predictor", y = "Residuals") +
       scale_colour_app()
     fig <- fig + theme(plot.margin = margin(t = 5, r = 5, b = 5, l = 5))
   } else {
