@@ -37,6 +37,7 @@ ui <- tagList(
   includeCSS("styles/styles.css"),
     
   ui <- navbarPage(
+    id = "main_nav",
     theme = bs_theme(version = 5, 
       bootswatch = "cerulean", 
       primary = "#B5A18B", secondary = "#B5A18B",

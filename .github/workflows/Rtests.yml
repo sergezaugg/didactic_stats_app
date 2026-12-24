@@ -35,5 +35,9 @@ jobs:
 
       - name: Run testthat
         run: |
-          Rscript -e 'testthat::test_file("tests/test-app-startup.R")'
           Rscript -e 'testthat::test_file("tests/test-server-workflow.R")'
+          Rscript -e 'testthat::test_file("tests/test-app-startup.R")'
+          Rscript -e 'testthat::test_file("tests/test-app-pages.R")'
+          
+          
+          

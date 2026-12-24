@@ -26,8 +26,10 @@ make_data_scatterplot <- function(x, df_lines, colo = FALSE) {
   fig <- ggplot(x) +
     theme(panel.grid = element_blank()) 
     
-  
   if (colo) {
+    # intentional code error to test it tests work ;-)
+    # 44=caca
+    
     fig <- fig + geom_point(aes(x = predictor, y = response, color = group))
     fig <- fig + labs(x = "Predictor", y = "Response", group = "Group")
     fig <- fig + geom_abline(data = df_lines,
