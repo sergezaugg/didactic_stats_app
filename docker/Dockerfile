@@ -40,4 +40,9 @@ RUN chown -R shiny:shiny /srv/shiny-server
 
 EXPOSE 3838
 
+# rocker/shiny ships a non-root 'shiny' user — run as it
+USER shiny 
+
+# command to execute when a container starts
+CMD ["/usr/bin/shiny-server"]
 

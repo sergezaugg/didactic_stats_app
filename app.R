@@ -48,7 +48,7 @@ ui <- tagList(
     # add custom title and logo
     title = app_custom_title(),
     # add version and (c) at bottom
-    app_footer(text = "v1.1.2 - © 2026 Serge Zaugg"),
+    app_footer(text = "v1.1.3 - © 2026 Serge Zaugg"),
 
     #  pages
     pages_ui_module(
