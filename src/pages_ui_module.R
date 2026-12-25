@@ -16,15 +16,25 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
         div(
           class = "panel-custom",
           
+          h5("Define data distribution"),
+
+          tags$hr(class = "divider-custom"),
+          make_group_controls_ns("_a", "Group A", const_x = const_x, b = betas_a, ns = ns),
+          # tags$hr(class = "divider-custom"),
+          make_group_controls_ns("_b", "Group B", const_x = const_x, b = betas_b, ns = ns),
+          tags$hr(class = "divider-custom"),
+          
+          
           fluidRow(
-            column(
-              width = 8,
-              h5("Define data distribution")
+            style = "display: flex; align-items: center;",
+            column(width = 6,
+              p("Generate a new random realization of the data")
             ),
+            column(width = 1),
             column(
-              width = 4,
+              width = 5, 
+              style = "text-align: center;",
               div(
-                style = "text-align: right;",
                 actionButton(
                   inputId = ns("btn_rerun"),
                   "Re-run",
@@ -35,11 +45,8 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
           ),
           
           tags$hr(class = "divider-custom"),
-          make_group_controls_ns("_a", "Group A", const_x = const_x, b = betas_a, ns = ns),
-          tags$hr(class = "divider-custom"),
-          make_group_controls_ns("_b", "Group B", const_x = const_x, b = betas_b, ns = ns),
-          tags$hr(class = "divider-custom"),
-          h5(paste0("Simulate ", title)),
+          
+          h6("Summary"),
           tags$p(text),
         )
       ),
