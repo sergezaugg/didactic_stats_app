@@ -4,6 +4,7 @@
 # ---------------------------
 
 pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", betas_b = "", text = "") {
+  
   ns <- NS(id)
 
   page <- tabPanel(
@@ -14,7 +15,25 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
         width = 4,
         div(
           class = "panel-custom",
-          h5("Define data distribution"),
+          
+          fluidRow(
+            column(
+              width = 8,
+              h5("Define data distribution")
+            ),
+            column(
+              width = 4,
+              div(
+                style = "text-align: right;",
+                actionButton(
+                  inputId = ns("btn_rerun"),
+                  "Re-run",
+                  icon = icon("rotate")
+                )
+              )
+            )
+          ),
+          
           tags$hr(class = "divider-custom"),
           make_group_controls_ns("_a", "Group A", const_x = const_x, b = betas_a, ns = ns),
           tags$hr(class = "divider-custom"),
