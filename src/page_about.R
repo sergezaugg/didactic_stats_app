@@ -13,9 +13,10 @@ page_about <- tabPanel(
         tags$hr(class = "divider-custom"),
         class = "panel-custom",
         tags$p("
-          Linear regression models are among the most versatile data analysis tools.
-          They can do simple t-tests and complex multiple regression models.
-          In my work, I was often asked to explain how regression works to non-statisticians,
+          Linear regression is one of the most versatile tools in data analysis, 
+          covering everything from simple t-tests to complex multiple regression models.
+          Working as a statistician, I was often asked to explain how regression 
+          works to people without statistical background ...
           but of course in '3 minutes' because everyone is 'ultra busy'.
           I would then draw some ugly sketches on a sheet of paper, which was sometimes more confusing than useful.
           This app fills the gap by providing interactive explanatory material.
@@ -41,7 +42,11 @@ page_about <- tabPanel(
         tags$p("
           The app's aim is didactic and therefore it is intentionally kept simple with one
           grouping variable and one continuous predictor and a fixed range of parameters.
-          ")
+          "),
+        tags$p("
+          In addition, the app helps build statistical intuition by simulating repeated studies, allowing users to explore 
+          how a particular regression model behaves across multiple realizations of the same experiment/study.
+          "),
       )
     ),
     column(

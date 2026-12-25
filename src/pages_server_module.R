@@ -5,6 +5,7 @@
 
 pages_server_module <- function(id, x_vals_a = NULL, x_vals_b = NULL) {
   moduleServer(id, function(input, output, session) {
+    
     if (is.null(x_vals_a)) {
       # ---------------------------
       # (1) get input from user
@@ -47,13 +48,14 @@ pages_server_module <- function(id, x_vals_a = NULL, x_vals_b = NULL) {
       ))
     }
 
-
     # ---------------------------
     # (2) compute stuff
     # simulate data
     df_all_x_free <- reactive({
+      input$btn_rerun  # trigger re-execution
       combine_dfs_lin(par_x_free_a(), par_x_free_b())
     })
+
     # fit models
     lim0_x_free <- reactive(fit_regression_models(df = df_all_x_free()))
     # just re-shape list

@@ -5,17 +5,27 @@
 
 ptext <- list(
   x_free_ti = "Unconstrained",
-  x_free_tx = "All simulation parameters are free.",
+  x_free_tx = "Parameters for predictor distribution (x axis) can be set manually.",
+  
   x_same_ti = "Randomized Experiment",
-  x_same_tx = "This simulates an experiment where predictor (covariate) is evenly
+  x_same_tx = "Simulates experimental data where predictor (covariate) is evenly
   distributed across both groups via randomization.
-  The predictor may have an association to response and then adjusting for it is adequate.",
+  The predictor may have an association to response (you can set this via β₁) 
+  and then adjusting for it (e.g. model M4) is generally adequate.",
+  
   x_uneq_ti = "Observational Data",
-  x_uneq_tx = "This simulates observational data where predictor (covariate)
-  is different between both groups.
-  Failing to adjust for predictor or group may lead to biased estimates.",
+  x_uneq_tx = "Simulates observational data where predictor (covariate)
+  is un-evenly distributed across both groups.
+  Predictor may have association to response (set this via β₁). 
+  Failing to adjust for predictor (M2) can lead to biased estimate of the 
+  between-group difference (groupB).
+  Failing to adjust for group (M3) can lead to biased estimate of the 
+  association.
+  ",
+  
   simpso_ti = "Simpson's Paradox",
-  simpso_tx = "Default has negative slope and group B higher than A.
-  This simulates Simpson's Paradox: M3 ignores groups and wrongly suggests a positive association.
+  simpso_tx = "This is a special case of observational data known as Simpson's Paradox.
+  Association to predictor is negative and group B is higher than A.
+  M3 ignores groups and wrongly suggests a positive association.
   M4 & M5 include group and show negative association."
 )

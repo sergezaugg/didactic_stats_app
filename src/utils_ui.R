@@ -30,19 +30,23 @@ make_group_controls_ns <- function(group, title, const_x = FALSE, b, ns) {
           choices = c(10, 20, 30, 50, 100),
           selected = 50
         ),
-        numericInput(
-          inputId = ns(paste0("sd_res", group)),
-          label = "σ (Noise)",
-          value = 1.0,
-          min = 0.2,
-          max = 5.0,
-          step = 0.2
-        )
+        tagAppendAttributes( # prevent direct typing
+          numericInput(
+            inputId = ns(paste0("sd_res", group)),
+            label = "σ (Noise)",
+            value = 1.0,
+            min = 0.5,
+            max = 4.0,
+            step = 0.5
+          ),
+        onkeydown = "return false;"
+        ),
       ),
       column(
         width = 4,
         if (const_x) {
-          tags$div("X values fixed")
+          # tags$div("X values fixed")
+          tags$div("")
         } else {
           tagList( # needed for shiny - tagList() groups multiple Shiny UI elements into one object
             sliderInput(
