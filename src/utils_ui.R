@@ -42,7 +42,8 @@ make_group_controls_ns <- function(group, title, const_x = FALSE, b, ns) {
       column(
         width = 4,
         if (const_x) {
-          tags$div("X values fixed")
+          # tags$div("X values fixed")
+          tags$div("")
         } else {
           tagList( # needed for shiny - tagList() groups multiple Shiny UI elements into one object
             sliderInput(
