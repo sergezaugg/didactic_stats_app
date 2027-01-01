@@ -16,23 +16,14 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
         div(
           class = "panel-custom",
           
-          h5("Define data distribution"),
-
-          tags$hr(class = "divider-custom"),
-          make_group_controls_ns("_a", "Group A", const_x = const_x, b = betas_a, ns = ns),
-          # tags$hr(class = "divider-custom"),
-          make_group_controls_ns("_b", "Group B", const_x = const_x, b = betas_b, ns = ns),
-          tags$hr(class = "divider-custom"),
-          
-          
           fluidRow(
             style = "display: flex; align-items: center;",
-            column(width = 6,
-              p("Generate a new random realization of the data")
+            column(width = 8,
+              h5("Data Simulation Settings")
             ),
             column(width = 1),
             column(
-              width = 5, 
+              width = 3,
               style = "text-align: center;",
               div(
                 actionButton(
@@ -43,9 +34,12 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
               )
             )
           ),
-          
+
           tags$hr(class = "divider-custom"),
-          
+          make_group_controls_ns("_a", "Group A", const_x = const_x, b = betas_a, ns = ns),
+          make_group_controls_ns("_b", "Group B", const_x = const_x, b = betas_b, ns = ns),
+          tags$hr(class = "divider-custom"),
+
           h6("Summary"),
           tags$p(text),
         )
@@ -55,7 +49,7 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
         width = 4,
         div(
           class = "panel-custom",
-          h5("Scatterplot, regression lines, residuals"),
+          h5("Scatterplot - regression lines - residuals"),
           tags$hr(class = "divider-custom"),
           fluidRow(
             column(

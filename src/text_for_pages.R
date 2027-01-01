@@ -10,13 +10,13 @@ ptext <- list(
   x_same_ti = "Randomized Experiment",
   x_same_tx = "Simulates experimental data where predictor (covariate) is evenly
   distributed across both groups via randomization.
-  The predictor may have an association to response (you can set this via β₁) 
+  The predictor may have an association to response (you can set this via Slope) 
   and then adjusting for it (e.g. model M4) is generally adequate.",
   
   x_uneq_ti = "Observational Data",
   x_uneq_tx = "Simulates observational data where predictor (covariate)
   is un-evenly distributed across both groups.
-  Predictor may have association to response (set this via β₁). 
+  Predictor may have association to response (set this via Slope). 
   Failing to adjust for predictor (M2) can lead to biased estimate of the 
   between-group difference (groupB).
   Failing to adjust for group (M3) can lead to biased estimate of the 
