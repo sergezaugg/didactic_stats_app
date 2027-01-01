@@ -17,10 +17,20 @@ renv::snapshot()
 lock <- renv::lockfile_read("renv.lock")
 c(
   tidyverse = "tidyverse" %in% names(lock$Packages),
-  ragg = "ragg" %in% names(lock$Packages),
   testthat = "testthat" %in% names(lock$Packages),
   shinytest2 = "shinytest2" %in% names(lock$Packages)
 )
+
+
+renv::rebuild()
+
+renv::install("ragg")
+renv::snapshot()
+lock <- renv::lockfile_read("renv.lock")
+"ragg" %in% names(lock$Packages)
+
+
+
 
 
 # renv::clean()
