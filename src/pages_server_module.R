@@ -48,9 +48,9 @@ pages_server_module <- function(id, x_vals_a = NULL, x_vals_b = NULL) {
       ))
     }
     
-    # Wait small time XXX ms after last change
-    par_x_free_a <- debounce(par_x_free_a, millis = 650)
-    par_x_free_b <- debounce(par_x_free_b, millis = 650)
+    # # Wait small time XXX ms after last change
+    # par_x_free_a <- debounce(par_x_free_a, millis = 100)
+    # par_x_free_b <- debounce(par_x_free_b, millis = 100)
     
 
     # ---------------------------
