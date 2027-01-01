@@ -4,6 +4,7 @@
 # ---------------------------
 
 # load packages
+library(ragg)
 library(dplyr)
 library(tibble)
 library(ggplot2)
@@ -23,8 +24,6 @@ source("src/text_for_pages.R")
 # load function page UI generations & server processing
 source("src/pages_ui_module.R")
 source("src/pages_server_module.R")
-# load styles
-source("styles/styles.R")
 # Enable automatic ggplot theming
 thematic::thematic_shiny()
 ggplot2::theme_set(theme_linedraw())
@@ -48,7 +47,7 @@ ui <- tagList(
     # add custom title and logo
     title = app_custom_title(),
     # add version and (c) at bottom
-    app_footer(text = "v1.1.3 - © 2026 Serge Zaugg"),
+    app_footer(text = "v1.1.4 - © 2026 Serge Zaugg"),
 
     #  pages
     pages_ui_module(
@@ -75,7 +74,12 @@ ui <- tagList(
     page_about,
     # elements right of navbar
     nav_spacer(),
-    nav_item(app_custom_theme_title("Theme")),
+    nav_item(
+      tags$span(
+        style = "display: inline-flex; align-items: center; gap: 10px;",
+        tags$span("Theme")
+      )
+    ),
     nav_item(input_dark_mode(mode = "dark")),
   )
 )

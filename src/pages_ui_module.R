@@ -16,36 +16,32 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
         div(
           class = "panel-custom",
           
-          h5("Define data distribution"),
-
-          tags$hr(class = "divider-custom"),
-          make_group_controls_ns("_a", "Group A", const_x = const_x, b = betas_a, ns = ns),
-          # tags$hr(class = "divider-custom"),
-          make_group_controls_ns("_b", "Group B", const_x = const_x, b = betas_b, ns = ns),
-          tags$hr(class = "divider-custom"),
-          
-          
           fluidRow(
             style = "display: flex; align-items: center;",
-            column(width = 6,
-              p("Generate a new random realization of the data")
+            column(width = 8,
+              h5("Data Simulation Settings"),
+              tags$div(style = "height: 10px;")
             ),
             column(width = 1),
             column(
-              width = 5, 
+              width = 3,
               style = "text-align: center;",
               div(
                 actionButton(
                   inputId = ns("btn_rerun"),
                   "Re-run",
-                  icon = icon("rotate")
+                  icon = icon("rotate"),
+                  class = "btn-sm"
                 )
               )
             )
           ),
-          
+
           tags$hr(class = "divider-custom"),
-          
+          make_group_controls_ns("_a", "Group A", const_x = const_x, b = betas_a, ns = ns),
+          make_group_controls_ns("_b", "Group B", const_x = const_x, b = betas_b, ns = ns),
+          tags$hr(class = "divider-custom"),
+
           h6("Summary"),
           tags$p(text),
         )
@@ -55,7 +51,8 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
         width = 4,
         div(
           class = "panel-custom",
-          h5("Scatterplot, regression lines, residuals"),
+          h5("Scatterplot - Regression Lines - Residuals"),
+          tags$div(style = "height: 10px;"),
           tags$hr(class = "divider-custom"),
           fluidRow(
             column(
@@ -101,7 +98,8 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
         4,
         div(
           class = "panel-custom",
-          h5("Statistical estimates"),
+          h5("Statistical Estimates"),
+          tags$div(style = "height: 10px;"),
           tags$hr(class = "divider-custom"),
           h6("Conventional coefficients"),
           tableOutput(ns("sel_tabconv")),
