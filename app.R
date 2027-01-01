@@ -24,8 +24,6 @@ source("src/text_for_pages.R")
 # load function page UI generations & server processing
 source("src/pages_ui_module.R")
 source("src/pages_server_module.R")
-# load styles
-source("styles/styles.R")
 # Enable automatic ggplot theming
 thematic::thematic_shiny()
 ggplot2::theme_set(theme_linedraw())

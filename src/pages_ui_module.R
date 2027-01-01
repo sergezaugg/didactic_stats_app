@@ -19,7 +19,8 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
           fluidRow(
             style = "display: flex; align-items: center;",
             column(width = 8,
-              h5("Data Simulation Settings")
+              h5("Data Simulation Settings"),
+              tags$div(style = "height: 10px;")
             ),
             column(width = 1),
             column(
@@ -29,7 +30,8 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
                 actionButton(
                   inputId = ns("btn_rerun"),
                   "Re-run",
-                  icon = icon("rotate")
+                  icon = icon("rotate"),
+                  class = "btn-sm"
                 )
               )
             )
@@ -50,6 +52,7 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
         div(
           class = "panel-custom",
           h5("Scatterplot - regression lines - residuals"),
+          tags$div(style = "height: 10px;"),
           tags$hr(class = "divider-custom"),
           fluidRow(
             column(
@@ -96,6 +99,7 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
         div(
           class = "panel-custom",
           h5("Statistical estimates"),
+          tags$div(style = "height: 10px;"),
           tags$hr(class = "divider-custom"),
           h6("Conventional coefficients"),
           tableOutput(ns("sel_tabconv")),
