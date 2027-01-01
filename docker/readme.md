@@ -1,7 +1,7 @@
 # Docker - Build and Usage quick guide
 
-* Docker command below are to build and use this specific repo
-* To build locally you should install **Docker Desktop**
+* Docker command below are to build and use this repo in dev mode
+* To build and run locally, install Docker Desktop or just Docker Engine (only Linux).
 * Go to root-dir of this repo (relative paths used during build)
 
 ## 1. Build image 
