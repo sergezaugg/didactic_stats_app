@@ -33,7 +33,7 @@ make_group_controls_ns <- function(group, title, const_x = FALSE, b, ns) {
           inputId = ns(paste0("n", group)),
           label = "N",
           choices = c(10, 20, 30, 50, 100),
-          selected = 50
+          selected = 30
         ),
         tagAppendAttributes( # prevent direct typing
           numericInput(

@@ -47,6 +47,11 @@ pages_server_module <- function(id, x_vals_a = NULL, x_vals_b = NULL) {
         sd_res = as.numeric(input$sd_res_b)
       ))
     }
+    
+    # Wait small time XXX ms after last change
+    par_x_free_a <- debounce(par_x_free_a, millis = 650)
+    par_x_free_b <- debounce(par_x_free_b, millis = 650)
+    
 
     # ---------------------------
     # (2) compute stuff
