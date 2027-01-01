@@ -51,7 +51,7 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
         width = 4,
         div(
           class = "panel-custom",
-          h5("Scatterplot - regression lines - residuals"),
+          h5("Scatterplot - Regression Lines - Residuals"),
           tags$div(style = "height: 10px;"),
           tags$hr(class = "divider-custom"),
           fluidRow(
@@ -98,7 +98,7 @@ pages_ui_module <- function(id, title = "aa", const_x = FALSE, betas_a = "", bet
         4,
         div(
           class = "panel-custom",
-          h5("Statistical estimates"),
+          h5("Statistical Estimates"),
           tags$div(style = "height: 10px;"),
           tags$hr(class = "divider-custom"),
           h6("Conventional coefficients"),
