@@ -38,27 +38,6 @@ For more control, use Rstudio's terminal
 Rscript --no-init-file -e "shiny::runApp(launch.browser = TRUE, port = 3838, host = '127.0.0.1')"
 ```
 
-### Project Structure
-
-```text
-didactic_stats_app/
-│
-├── app.R                    # Main application entry point
-├── src/                     # Shared functions and components
-├── contents/                # static items: pics, codebooks etc.
-├── styles/                  # Style definitions, CSS and R
-│
-├── renv/                    # Project-specific package environment
-├── renv.lock                # Package versions and dependency snapshot
-├── .Rprofile                # R startup config (used for renv activation)
-│
-├── .gitignore               # Files excluded from version control
-├── didactic_stats_app.Rproj # RStudio project configuration
-├── readme.md
-└── LICENSE
-```
-
-
 ### Credits
 Web-app concept, analytics and implementation by Serge Zaugg ([Pollito-ML](https://github.com/sergezaugg))
 

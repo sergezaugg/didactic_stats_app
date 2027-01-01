@@ -76,7 +76,12 @@ ui <- tagList(
     page_about,
     # elements right of navbar
     nav_spacer(),
-    nav_item(app_custom_theme_title("Theme")),
+    nav_item(
+      tags$span(
+        style = "display: inline-flex; align-items: center; gap: 10px;",
+        tags$span("Theme")
+      )
+    ),
     nav_item(input_dark_mode(mode = "dark")),
   )
 )
